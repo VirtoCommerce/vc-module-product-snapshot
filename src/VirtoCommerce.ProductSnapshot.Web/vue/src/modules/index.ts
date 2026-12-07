@@ -1,7 +1,6 @@
 import * as blades from "./pages";
 import * as locales from "./locales";
 import { defineAppModule, useExtensionPoint } from "@vc-shell/framework";
-import { markRaw } from "vue";
 import type { OrdersLineItemToolbarCommand } from "./toolbar";
 
 // "Product snapshot" on the order line item blade's toolbar (legacy: toolbarService on
@@ -9,7 +8,6 @@ import type { OrdersLineItemToolbarCommand } from "./toolbar";
 useExtensionPoint("orders-line-item-toolbar").add({
   id: "product-snapshot",
   priority: 3,
-  component: markRaw({ render: () => null }),
   meta: {
     title: "PRODUCT_SNAPSHOT.TITLE",
     icon: "lucide-camera",
