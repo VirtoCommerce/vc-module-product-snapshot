@@ -20,5 +20,8 @@
   },
   "webpack": {
     "stats": "verbose"
+  },
+  "overrides": {
+    "parse5": "^8.1.1"
   }
 }
